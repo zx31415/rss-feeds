@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:38:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:41:54 +0000</lastBuildDate>
+    <item>
+      <title>How Drug Lords Transformed the Amazon Into an Underworld Crossroads</title>
+      <link>https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56?mod=rss_worldnews</link>
+      <description>From cocaine to illegal gold and timber, criminal gangs are exploiting the rain forest’s vast, lawless frontiers to build a booming illicit economy.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56?mod=rss_worldnews</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>India’s Caste Census Spurs Political Reckoning Over Affirmative Action</title>
       <link>https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Prime Minister Christopher Luxon needs support of newcomer Qiulae Wong’s Opportunity Party to form majority government.</description>
       <guid isPermaLink="true">https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_worldnews</guid>
       <pubDate>Fri, 27 Nov 2026 04:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The AI Boom Looks Alive and Well in Asia</title>
-      <link>https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697?mod=rss_worldnews</link>
-      <description>Stocks are having a wild ride thanks to the Nvidia affair, but AI-linked exports and investment are still driving growth—for now.</description>
-      <guid isPermaLink="true">https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697?mod=rss_worldnews</guid>
-      <pubDate>Fri, 27 Nov 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
