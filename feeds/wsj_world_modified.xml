@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:59:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:58:22 +0000</lastBuildDate>
+    <item>
+      <title>Xi Jinping Has Made His Government Afraid to Govern</title>
+      <link>https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews</link>
+      <description>The leader’s purges have struck so much fear into Chinese officials that they’re reluctant to act, even on the most pressing issues</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews</guid>
+      <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right</title>
       <link>https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Canada posted a third-quarter current-account surplus, marking the first time in about four years the country has recorded two consecutive quarterly surpluses, though it was smaller than expected.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/canada-posts-current-account-surplus-of-c-4-48-billion-6d4451a7?mod=rss_worldnews</guid>
       <pubDate>Fri, 27 Nov 2026 14:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>France Slips Into Recession as Exports Sag</title>
-      <link>https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews</link>
-      <description>The French economy tipped into a recession in the third quarter as summer heat waves slowed Airbus’s factories.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews</guid>
-      <pubDate>Fri, 27 Nov 2026 13:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
