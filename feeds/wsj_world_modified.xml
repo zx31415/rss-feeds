@@ -8,7 +8,42 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:15:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:59:27 +0000</lastBuildDate>
+    <item>
+      <title>The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients</title>
+      <link>https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23?mod=rss_worldnews</link>
+      <description>A young doctor tries to keep her sanity while caring for refugees in Kenya. “How can I leave this place? These people need someone.”</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23?mod=rss_worldnews</guid>
+      <pubDate>Tue, 01 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Spain’s Far-Right Vox Captured Young Voters</title>
+      <link>https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews</link>
+      <description>Disillusioned young adults propelled the nationalist party to the brink of a coalition government.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews</guid>
+      <pubDate>Tue, 01 Dec 2026 01:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open</title>
+      <link>https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews</link>
+      <description>Tehran is broadening its set of targets beyond tankers and cargo vessels to go after the nuts and bolts of the operation.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kim Jong Un’s First State Visit to China Signals His Growing Clout</title>
+      <link>https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews</link>
+      <description>Xi Jinping appears likely to host his North Korean counterpart in the coming days, at a time when the dictator is being courted by the U.S. and Russia.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews</guid>
+      <pubDate>Mon, 30 Nov 2026 23:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump Administration Issues Blunt Warning About China Commercial Ties</title>
+      <link>https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews</link>
+      <description>American businesses could face retaliation amid what U.S. agencies say is a deteriorating investment climate in China.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews</guid>
+      <pubDate>Mon, 30 Nov 2026 23:07:00 +0000</pubDate>
+    </item>
     <item>
       <title>Israel Agrees to Let Trump’s International Force Into Gaza</title>
       <link>https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews</link>
@@ -17,9 +52,9 @@
       <pubDate>Mon, 30 Nov 2026 17:47:00 +0000</pubDate>
     </item>
     <item>
-      <title>U.S.-Sanctioned International Court Puts an Ex-President on Trial for First Time</title>
+      <title>U.S.-Sanctioned International Court Puts an Ex-President on Trial</title>
       <link>https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews</link>
-      <description>The ICC was set up to hold the world’s most powerful to account, but the Philippines’ Rodrigo Duterte is the first former leader to face its judges.</description>
+      <description>Former Philippine President Rodrigo Duterte is one of the first current or former heads of state to stand trial at the ICC.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews</guid>
       <pubDate>Mon, 30 Nov 2026 12:59:00 +0000</pubDate>
     </item>
@@ -36,13 +71,6 @@
       <description>The Popular Party is expected to form a government with the hard-right Vox party.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews</guid>
       <pubDate>Mon, 30 Nov 2026 11:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kim Jong Un’s First State Visit to China Signals His Growing Clout</title>
-      <link>https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews</link>
-      <description>Xi Jinping appears likely to host his North Korean counterpart in the coming days, at a time when the dictator is being courted by the U.S. and Russia.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews</guid>
-      <pubDate>Mon, 30 Nov 2026 10:36:00 +0000</pubDate>
     </item>
     <item>
       <title>Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents</title>
@@ -80,6 +108,13 @@
       <pubDate>Sun, 29 Nov 2026 10:30:00 +0000</pubDate>
     </item>
     <item>
+      <title>Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85</title>
+      <link>https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9?mod=rss_worldnews</link>
+      <description>The singer and songwriter, who wrote some of the group’s biggest hits and famously clashed with his bandmates, toured into his 80s.</description>
+      <guid isPermaLink="true">https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9?mod=rss_worldnews</guid>
+      <pubDate>Sun, 29 Nov 2026 05:10:00 +0000</pubDate>
+    </item>
+    <item>
       <title>India’s Caste Census Spurs Political Reckoning Over Affirmative Action</title>
       <link>https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews</link>
       <description>The government is embarking on a massive count of the country’s castes, an effort that is stirring friction over quotas for jobs and schooling.</description>
@@ -113,41 +148,6 @@
       <description>The decision paves the way for a rating downgrade as mounting public debt and political uncertainty threaten the country’s finances.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?mod=rss_worldnews</guid>
       <pubDate>Sat, 28 Nov 2026 10:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater</title>
-      <link>https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews</link>
-      <description>As Abelardo de la Espriella wages war on cocaine-fueled guerrillas, fiscal woes and heavily armed militants pose obstacles.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Karl Marx’s Ideas Are Making a Comeback in Europe</title>
-      <link>https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews</link>
-      <description>From nationalizations to price controls, socialist policies are experiencing a renaissance across Europe.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Starlink Limits Force Ukraine to Fight With the Brakes On</title>
-      <link>https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews</link>
-      <description>Fly a drone too fast and the connection might cut out. Too slow, and it becomes easier to intercept.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting</title>
-      <link>https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews</link>
-      <description>Oil futures settled lower with traders weighing renewed threats to Middle Eastern supplies and awaiting a weekend meeting of the Organization of the Petroleum Exporting Countries and its allies to discuss output policy for 2027.</description>
-      <guid isPermaLink="true">https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews</guid>
-      <pubDate>Fri, 27 Nov 2026 20:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban</title>
-      <link>https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews</link>
-      <description>The law, the first of its kind in North America, bars most public-sector employees from wearing religious symbols, such as the hijab and the kippah, while on the job.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews</guid>
-      <pubDate>Fri, 27 Nov 2026 19:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
