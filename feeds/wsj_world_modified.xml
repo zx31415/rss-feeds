@@ -8,13 +8,20 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:54:14 +0000</lastBuildDate>
+    <item>
+      <title>Explosion at Russian Nuclear-Research Facility Kills Five</title>
+      <link>https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews</link>
+      <description>Russian authorities said a fire has been contained and the fatal accident poses no further danger.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews</guid>
+      <pubDate>Fri, 04 Dec 2026 14:54:00 +0000</pubDate>
+    </item>
     <item>
       <title>Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen</title>
       <link>https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews</link>
       <description>French and British officials say a purported transcript of a call that prompted threats from the Kremlin is fake.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews</guid>
-      <pubDate>Fri, 04 Dec 2026 07:25:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 08:29:00 +0000</pubDate>
     </item>
     <item>
       <title>Asian Markets Turn Lower as Crypto Crash Revives AI Fears</title>
@@ -141,13 +148,6 @@
       <description>Secretary of State Marco Rubio endorsed a Polish bid to intercept Russian missiles or drones over Ukraine—before they reach alliance territory.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc?mod=rss_worldnews</guid>
       <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter</title>
-      <link>https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=rss_worldnews</link>
-      <description>Plus, the NYSE and Nasdaq rivalry shifts to a new battleground, and MLB’s lockout threatens the coming season—here is what to know.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=rss_worldnews</guid>
-      <pubDate>Wed, 02 Dec 2026 11:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
