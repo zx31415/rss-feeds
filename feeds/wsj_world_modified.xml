@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:29:56 +0000</lastBuildDate>
+    <item>
+      <title>The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children</title>
+      <link>https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews</link>
+      <description>A claim that Ukrainian children were sent to a North Korean retreat spurred a rancorous exchange of sanctions and envoy recalls.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eight New Things We Learned From the Jensen Huang Testimony Transcript</title>
+      <link>https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews</link>
+      <description>The Nvidia CEO appeared before House committees earlier this week for a closed-door interview</description>
+      <guid isPermaLink="true">https://www.wsj.com/business/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=rss_worldnews</guid>
+      <pubDate>Sat, 05 Dec 2026 02:27:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce</title>
       <link>https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews</link>
@@ -134,20 +148,6 @@
       <description>The Canadian prime minister’s plan is a departure from his predecessor’s approach.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/canadas-carney-reveals-climate-plan-focused-on-clean-energy-incentives-4853cfe3?mod=rss_worldnews</guid>
       <pubDate>Thu, 03 Dec 2026 17:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says</title>
-      <link>https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1?mod=rss_worldnews</link>
-      <description>Economic losses from Europe’s heatwaves, droughts and floods this summer highlight the growing economic impact of a changing climate as global leaders struggle to agree on lasting solutions.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1?mod=rss_worldnews</guid>
-      <pubDate>Thu, 03 Dec 2026 16:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hezbollah Protests Spark Violence in Standoff With Lebanese Government</title>
-      <link>https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews</link>
-      <description>Supporters of the Iran-backed militia clashed with soldiers in demonstrations against the prosecution of members charged with transporting explosives.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews</guid>
-      <pubDate>Thu, 03 Dec 2026 14:58:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:29:56 +0000</lastBuildDate>
+    <item>
+      <title>Airtel Money shows London still has emerging-market pull</title>
+      <link>https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1</link>
+      <description>Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet</description>
+      <guid isPermaLink="true">https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1</guid>
+      <pubDate>Sat, 05 Dec 2026 05:01:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>The improbable maths of Elon Musk’s mega-merger</title>
+      <link>https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1</link>
+      <description>The directors hammering out a deal between Tesla and SpaceX have to please two sets of shareholders</description>
+      <guid isPermaLink="true">https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:05 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic and OpenAI systems vulnerable to Chinese state hackers</title>
       <link>https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>IT and data technology bonds now make up 6.3% of the FTSE US broad investment grade index, from 4.2% last year</description>
       <guid isPermaLink="true">https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’</title>
-      <link>https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1</link>
-      <description>John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’</description>
-      <guid isPermaLink="true">https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 03:13:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why China rolled out the red carpet for North Korea’s Kim</title>
-      <link>https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1</link>
-      <description>First official state visit to Beijing comes as Pyongyang has strengthened ties with Moscow</description>
-      <guid isPermaLink="true">https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:50:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
