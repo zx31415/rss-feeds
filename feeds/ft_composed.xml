@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:29:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:17:46 +0000</lastBuildDate>
+    <item>
+      <title>Wall Street prepares to pull an all-nighter on stock trading</title>
+      <link>https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1</link>
+      <description>NYSE and Nasdaq extend their opening hours to cater to global investors</description>
+      <guid isPermaLink="true">https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Luxury turnarounds borrow from the bog-standard kind</title>
+      <link>https://www.ft.com/content/7f23751b-fa86-41e1-826e-1092eddcef8d?syn-25a6b1a6=1</link>
+      <description>The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales</description>
+      <guid isPermaLink="true">https://www.ft.com/content/7f23751b-fa86-41e1-826e-1092eddcef8d?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:07 +0000</pubDate>
+    </item>
     <item>
       <title>Airtel Money shows London still has emerging-market pull</title>
       <link>https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules</description>
       <guid isPermaLink="true">https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>US biotechs break with Big Pharma to back Trump curbs on China investment</title>
-      <link>https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1?syn-25a6b1a6=1</link>
-      <description>Group of drug developers and investors wants to stem the flow of capital to Chinese rivals</description>
-      <guid isPermaLink="true">https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Your stodgy bond fund may be turning into a bet on AI</title>
-      <link>https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1</link>
-      <description>IT and data technology bonds now make up 6.3% of the FTSE US broad investment grade index, from 4.2% last year</description>
-      <guid isPermaLink="true">https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
