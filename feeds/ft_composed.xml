@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:17:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:52:05 +0000</lastBuildDate>
+    <item>
+      <title>Wall Street begins 23-hour trading</title>
+      <link>https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1</link>
+      <description>Start of US stock exchange activity moves up to Asia morning</description>
+      <guid isPermaLink="true">https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 07 Dec 2026 07:01:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>The real bad news is wages, not payrolls</title>
+      <link>https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1</link>
+      <description>Plus, the sustainability of the market recovery</description>
+      <guid isPermaLink="true">https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 07 Dec 2026 06:30:03 +0000</pubDate>
+    </item>
     <item>
       <title>Wall Street prepares to pull an all-nighter on stock trading</title>
       <link>https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>Evidence shows that dealing is most efficient when it is concentrated</description>
       <guid isPermaLink="true">https://www.ft.com/content/e31ee12f-d5b0-4152-9021-460a759ff8c4?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 03 Dec 2026 10:17:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese robots miss Humanoids Summit, Jensen grilled</title>
-      <link>https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1</link>
-      <description>The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times</description>
-      <guid isPermaLink="true">https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 07:53:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Carmakers warn most EVs sold in EU would not get ‘Made in Europe’ subsidies</title>
-      <link>https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1</link>
-      <description>Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules</description>
-      <guid isPermaLink="true">https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
