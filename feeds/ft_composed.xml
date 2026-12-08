@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:28:28 +0000</lastBuildDate>
+    <item>
+      <title>Chinese chip smugglers look to Europe</title>
+      <link>https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1</link>
+      <description>US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power</description>
+      <guid isPermaLink="true">https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>China’s exports jump by a third despite pushback from EU and US</title>
+      <link>https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1</link>
+      <description>Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners</description>
+      <guid isPermaLink="true">https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 08 Dec 2026 03:14:05 +0000</pubDate>
+    </item>
     <item>
       <title>Nvidia shares fall 6% after delay to quarterly report</title>
       <link>https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>AI group to join index of tech stocks after exchange operator loosened entry requirements</description>
       <guid isPermaLink="true">https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d</guid>
       <pubDate>Fri, 04 Dec 2026 08:03:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gold Fields goes against the commodity M&amp;A rule book</title>
-      <link>https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1</link>
-      <description>South African miner improves its bid for Northern Star by offering a dollop of cash, but it is unlikely to be the final word in the saga</description>
-      <guid isPermaLink="true">https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1</guid>
-      <pubDate>Fri, 04 Dec 2026 05:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s DeepSeek and Moonshot push into ‘physical AI’ for robots</title>
-      <link>https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1</link>
-      <description>Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids</description>
-      <guid isPermaLink="true">https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1</guid>
-      <pubDate>Fri, 04 Dec 2026 05:00:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
