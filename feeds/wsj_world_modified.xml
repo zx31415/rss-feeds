@@ -8,13 +8,27 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:17:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:09:09 +0000</lastBuildDate>
+    <item>
+      <title>WSJ Got a Rare Look at Southern Lebanon’s Scorched Earth</title>
+      <link>https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=rss_worldnews</link>
+      <description>U.N. peacekeepers are preparing to leave a war zone where peace between Israel and Hezbollah has proved elusive, stoking fears of what comes next.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=rss_worldnews</guid>
+      <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Robot Soldiers, Satellites Help China Push Boundaries of Military Tech</title>
+      <link>https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews</link>
+      <description>The breadth of China’s military expansion are in the spotlight this week with the public display of new military hardware.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips</title>
       <link>https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews</link>
       <description>Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews</guid>
-      <pubDate>Tue, 08 Dec 2026 19:57:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 22:46:00 +0000</pubDate>
     </item>
     <item>
       <title>I Went to the High Arctic as Russia’s War With Ukraine Hits the Region</title>
@@ -134,20 +148,6 @@
       <description>Large paydays for braving fire in the Strait of Hormuz draw out older vessels that once ran sanctioned oil.</description>
       <guid isPermaLink="true">https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews</guid>
       <pubDate>Tue, 08 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas</title>
-      <link>https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b?mod=rss_worldnews</link>
-      <description>The rapidly intensifying climate event is inundating towns near the Pacific while causing forest fires in the Amazon—and it has yet to peak.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b?mod=rss_worldnews</guid>
-      <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Making a Simple Painkiller Became a Test of Europe’s Industrial Might</title>
-      <link>https://www.wsj.com/health/pharma/how-making-a-simple-painkiller-became-a-test-of-europes-industrial-might-6b9624c8?mod=rss_worldnews</link>
-      <description>An effort to produce the active ingredient in Tylenol has turned into an object lesson: Achieving self-sufficiency in critical parts of the economy is really hard.</description>
-      <guid isPermaLink="true">https://www.wsj.com/health/pharma/how-making-a-simple-painkiller-became-a-test-of-europes-industrial-might-6b9624c8?mod=rss_worldnews</guid>
-      <pubDate>Mon, 07 Dec 2026 19:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
