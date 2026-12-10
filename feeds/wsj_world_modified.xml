@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:21:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:26:09 +0000</lastBuildDate>
+    <item>
+      <title>U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark</title>
+      <link>https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_worldnews</link>
+      <description>The United Arab Emirates launched a national stock benchmark, combining companies from Dubai and Abu Dhab.</description>
+      <guid isPermaLink="true">https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_worldnews</guid>
+      <pubDate>Thu, 10 Dec 2026 08:43:00 +0000</pubDate>
+    </item>
     <item>
       <title>Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate</title>
       <link>https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Tensions between the White House and Ukraine are flaring as the president’s standoff with Democratic lawmakers threatens to leave Kyiv as collateral damage.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews</guid>
       <pubDate>Tue, 08 Dec 2026 16:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say</title>
-      <link>https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews</link>
-      <description>Trump administration officials predict Tehran will be forced to negotiate an end to its nuclear ambitions or risk collapse.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews</guid>
-      <pubDate>Tue, 08 Dec 2026 15:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
