@@ -8,7 +8,35 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:39:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:21:17 +0000</lastBuildDate>
+    <item>
+      <title>US stocks set to fall as forecasts show more rate rises to come</title>
+      <link>https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1</link>
+      <description>Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections</description>
+      <guid isPermaLink="true">https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 08:15:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hawks, flying in unison</title>
+      <link>https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1</link>
+      <description>Plus, earnings are worryingly high</description>
+      <guid isPermaLink="true">https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical chemicals are the next hidden vulnerability</title>
+      <link>https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0</link>
+      <description>There needs to be more visibility on industry data to identify risks and build resilience</description>
+      <guid isPermaLink="true">https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Luxury’s China reckoning: slump forces rethink of boomtime expansion</title>
+      <link>https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1</link>
+      <description>Shakeout in market on which the industry has long relied for growth is forcing brands to become more selective about where they invest</description>
+      <guid isPermaLink="true">https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:03 +0000</pubDate>
+    </item>
     <item>
       <title>US stocks waver ahead of Fed decision</title>
       <link>https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1</link>
@@ -120,34 +148,6 @@
       <description>The region’s CEOs are finally starting to regain their nerve</description>
       <guid isPermaLink="true">https://www.ft.com/content/015d06d2-d185-48b6-8678-7bae8c433eef?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 08 Dec 2026 05:00:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market</title>
-      <link>https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1</link>
-      <description>Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe</description>
-      <guid isPermaLink="true">https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese smugglers reroute AI chips through Europe</title>
-      <link>https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1</link>
-      <description>US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power</description>
-      <guid isPermaLink="true">https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>South Korea holds opportunities beyond the chipmakers</title>
-      <link>https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1</link>
-      <description>Shipbuilding is a promising industry that investors have mostly overlooked</description>
-      <guid isPermaLink="true">https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese chip smugglers look to Europe</title>
-      <link>https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1</link>
-      <description>US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power</description>
-      <guid isPermaLink="true">https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
