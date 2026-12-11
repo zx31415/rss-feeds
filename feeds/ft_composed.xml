@@ -8,13 +8,55 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:21:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:18:35 +0000</lastBuildDate>
     <item>
-      <title>US stocks set to fall as forecasts show more rate rises to come</title>
+      <title>Stocks slide and dollar surges after Fed signals further rate rises</title>
       <link>https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1</link>
-      <description>Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections</description>
+      <description>Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation</description>
       <guid isPermaLink="true">https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 10 Dec 2026 08:15:33 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 01:23:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Europe seeks to halt global US controls on AI hardware</title>
+      <link>https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1</link>
+      <description>Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China</description>
+      <guid isPermaLink="true">https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:20:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Trump’s targeted tariffs are needed</title>
+      <link>https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c</link>
+      <description>China is not the only country running an industrial policy playbook that exacerbates distortions in the system</description>
+      <guid isPermaLink="true">https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>New York Times puts its faith in the power of ‘the bundle’</title>
+      <link>https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1</link>
+      <description>Newspaper’s move to make itself just one part of a portfolio of entertainment brands has paid off financially</description>
+      <guid isPermaLink="true">https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:29:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maserati pins revival on tech tie-up with Huawei under new CEO</title>
+      <link>https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1</link>
+      <description>Deal deepens owner Stellantis’s links with China as it looks for ways to save luxury marque</description>
+      <guid isPermaLink="true">https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 14:44:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump says US and China will extend trade truce</title>
+      <link>https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1</link>
+      <description>US president to meet China’s Xi Jinping at G20 summit next week</description>
+      <guid isPermaLink="true">https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 14:36:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>China’s success isn’t what you think it is</title>
+      <link>https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1</link>
+      <description>An interview with MIT Sloan professor Yasheng Huang</description>
+      <guid isPermaLink="true">https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:06 +0000</pubDate>
     </item>
     <item>
       <title>Hawks, flying in unison</title>
@@ -31,9 +73,9 @@
       <pubDate>Thu, 10 Dec 2026 05:00:12 +0000</pubDate>
     </item>
     <item>
-      <title>Luxury’s China reckoning: slump forces rethink of boomtime expansion</title>
+      <title>China’s luxury boom is over</title>
       <link>https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1</link>
-      <description>Shakeout in market on which the industry has long relied for growth is forcing brands to become more selective about where they invest</description>
+      <description>Western brands are rethinking their approach to a market that was once a growth engine</description>
       <guid isPermaLink="true">https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:03 +0000</pubDate>
     </item>
@@ -106,48 +148,6 @@
       <description>Beijing is seeking control of a strategic waterway — reef by reef</description>
       <guid isPermaLink="true">https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1</guid>
       <pubDate>Wed, 09 Dec 2026 05:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes</title>
-      <link>https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1</link>
-      <description>Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation</description>
-      <guid isPermaLink="true">https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 21:21:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>US stock rebound fizzles as Nvidia falls further</title>
-      <link>https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1</link>
-      <description>Modest Wall Street moves follow latest bout of volatility for AI trade</description>
-      <guid isPermaLink="true">https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 17:13:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Insurers’ clever dealings put US watchdogs on guard</title>
-      <link>https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1</link>
-      <description>There are signs that regulators, under growing pressure to grapple with complex financial engineering, are taking a harder line</description>
-      <guid isPermaLink="true">https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 14:47:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese premier to visit UK as Burnham seeks to rebuild ties</title>
-      <link>https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1</link>
-      <description>Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit</description>
-      <guid isPermaLink="true">https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 09:02:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Australia arrests man over alleged spying for China</title>
-      <link>https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1</link>
-      <description>Federal police say accountant will be charged with providing information to Ministry of State Security</description>
-      <guid isPermaLink="true">https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 08:25:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Europe’s corporate borrowers are leaning back into leverage</title>
-      <link>https://www.ft.com/content/015d06d2-d185-48b6-8678-7bae8c433eef?syn-25a6b1a6=1</link>
-      <description>The region’s CEOs are finally starting to regain their nerve</description>
-      <guid isPermaLink="true">https://www.ft.com/content/015d06d2-d185-48b6-8678-7bae8c433eef?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
