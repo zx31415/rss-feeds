@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:59:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:26:06 +0000</lastBuildDate>
+    <item>
+      <title>US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</title>
+      <link>https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1</link>
+      <description>Rules from Washington on access to chips and Nvidia scandal are complicating talks</description>
+      <guid isPermaLink="true">https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 13 Dec 2026 14:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Will markets deliver a ‘Santa rally’ this Christmas?</title>
+      <link>https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1</link>
+      <description>Market Questions is the FT’s guide to the week ahead</description>
+      <guid isPermaLink="true">https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:08 +0000</pubDate>
+    </item>
     <item>
       <title>At least there’s one UK company that will not get taken over on the cheap</title>
       <link>https://www.ft.com/content/84e92c75-df62-47ae-be78-660e0ada6433?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>Deal deepens owner Stellantis’s links with China as it looks for ways to save luxury marque</description>
       <guid isPermaLink="true">https://www.ft.com/content/d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 10 Dec 2026 14:44:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump says US and China will extend trade truce</title>
-      <link>https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1</link>
-      <description>US president to meet China’s Xi Jinping at G20 summit next week</description>
-      <guid isPermaLink="true">https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 10 Dec 2026 14:36:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s success isn’t what you think it is</title>
-      <link>https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1</link>
-      <description>An interview with MIT Sloan professor Yasheng Huang</description>
-      <guid isPermaLink="true">https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 10 Dec 2026 11:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
