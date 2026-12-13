@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:46:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:59:50 +0000</lastBuildDate>
+    <item>
+      <title>Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy</title>
+      <link>https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews</link>
+      <description>Investigators looking into the city’s former party chief have questioned AI company executives.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews</guid>
+      <pubDate>Sun, 13 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>These Two Women Are Driving Europe’s Rightward Shift</title>
       <link>https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Former general Gadi Eisenkot became Israel’s new prime minister, ousting Benjamin Netanyahu from power and ushering in a diverse new government.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732?mod=rss_worldnews</guid>
       <pubDate>Fri, 11 Dec 2026 00:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canada Plans a New Foreign-Spy Unit, Seeking More Autonomy</title>
-      <link>https://www.wsj.com/world/americas/canada-plans-a-new-foreign-spy-unit-seeking-more-autonomy-8a51ef7e?mod=rss_worldnews</link>
-      <description>Prime Minister Mark Carney cast the move as necessary for shoring up the country’s sovereignty.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/canada-plans-a-new-foreign-spy-unit-seeking-more-autonomy-8a51ef7e?mod=rss_worldnews</guid>
-      <pubDate>Thu, 10 Dec 2026 21:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

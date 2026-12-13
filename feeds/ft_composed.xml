@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:10:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:59:50 +0000</lastBuildDate>
+    <item>
+      <title>At least there’s one UK company that will not get taken over on the cheap</title>
+      <link>https://www.ft.com/content/84e92c75-df62-47ae-be78-660e0ada6433?syn-25a6b1a6=1</link>
+      <description>Insurance group Hiscox’s shares have become reassuringly expensive</description>
+      <guid isPermaLink="true">https://www.ft.com/content/84e92c75-df62-47ae-be78-660e0ada6433?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>China’s humbling of Europe’s luxury giants</title>
+      <link>https://www.ft.com/content/599a816b-f04a-4588-a8a7-e83915487796?syn-25a6b1a6=1</link>
+      <description>Brands including Gucci and Louis Vuitton are struggling as ostentatious displays of wealth go out of fashion</description>
+      <guid isPermaLink="true">https://www.ft.com/content/599a816b-f04a-4588-a8a7-e83915487796?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:09 +0000</pubDate>
+    </item>
     <item>
       <title>Birkenstock’s anti-fashion pitch comes undone</title>
       <link>https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>An interview with MIT Sloan professor Yasheng Huang</description>
       <guid isPermaLink="true">https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 10 Dec 2026 11:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hawks, flying in unison</title>
-      <link>https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1</link>
-      <description>Plus, earnings are worryingly high</description>
-      <guid isPermaLink="true">https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical chemicals are the next hidden vulnerability</title>
-      <link>https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0</link>
-      <description>There needs to be more visibility on industry data to identify risks and build resilience</description>
-      <guid isPermaLink="true">https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0</guid>
-      <pubDate>Thu, 10 Dec 2026 05:00:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
