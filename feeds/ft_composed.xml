@@ -8,7 +8,35 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:38:07 +0000</lastBuildDate>
+    <item>
+      <title>The ghosts of corrections past</title>
+      <link>https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1</link>
+      <description>If things get worse for stocks, the Fed won’t be able to save us</description>
+      <guid isPermaLink="true">https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>BP just made itself a more attractive takeover target</title>
+      <link>https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1</link>
+      <description>It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders</description>
+      <guid isPermaLink="true">https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adyen is fintech’s answer to the luxury ‘dupe’ trend</title>
+      <link>https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1</link>
+      <description>Dutch payments platform benefits from giant rival Stripe’s plans to stay private</description>
+      <guid isPermaLink="true">https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>China’s failed plan to engineer nature</title>
+      <link>https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1</link>
+      <description>Researchers are finding hidden costs of Beijing’s project to plant billions of trees over the decades</description>
+      <guid isPermaLink="true">https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:06 +0000</pubDate>
+    </item>
     <item>
       <title>Altnet M&amp;A tests the UK’s willingness to move with the times</title>
       <link>https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1</link>
@@ -120,34 +148,6 @@
       <description>Slowing industrial growth and weak demand point to signs of strain in export-led model</description>
       <guid isPermaLink="true">https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 15 Dec 2026 07:36:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sensodyne maker Haleon needs a minty-fresh new approach</title>
-      <link>https://www.ft.com/content/8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9?syn-25a6b1a6=1</link>
-      <description>Sometimes, a breath of fresh air can help clear up those managerial headaches</description>
-      <guid isPermaLink="true">https://www.ft.com/content/8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 15 Dec 2026 05:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese borrowing costs sink to record lows as investors bet on deflation</title>
-      <link>https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1</link>
-      <description>Ten-year yields have hit 1.5% as China defies global bond sell-off</description>
-      <guid isPermaLink="true">https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 15 Dec 2026 05:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>A defiant Putin at the G20</title>
-      <link>https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de?syn-25a6b1a6=1</link>
-      <description>Russia’s president addressed the summit for the first time since 2021</description>
-      <guid isPermaLink="true">https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Putin’s appearance at G20 overshadows Trump’s Miami summit</title>
-      <link>https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1</link>
-      <description>Russian president’s hardline comments condemned by European leaders</description>
-      <guid isPermaLink="true">https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 15 Dec 2026 03:20:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
