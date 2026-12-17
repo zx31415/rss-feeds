@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:15:57 +0000</lastBuildDate>
+    <item>
+      <title>Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats</title>
+      <link>https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews</link>
+      <description>The escalation has left a trail of damage and injuries but hasn’t stopped the U.S.-backed flow of oil.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews</guid>
+      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die</title>
       <link>https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>The release of activists and former military officers marks the latest sign of loosening authoritarian measures under U.S. pressure.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6?mod=rss_worldnews</guid>
       <pubDate>Tue, 15 Dec 2026 22:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says</title>
-      <link>https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_worldnews</link>
-      <description>Bank of Canada Gov. Tiff Macklem said November’s consumer-price index report was a welcome development.</description>
-      <guid isPermaLink="true">https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_worldnews</guid>
-      <pubDate>Tue, 15 Dec 2026 22:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
