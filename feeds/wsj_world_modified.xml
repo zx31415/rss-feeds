@@ -8,7 +8,28 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:58:00 +0000</lastBuildDate>
+    <item>
+      <title>A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die</title>
+      <link>https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews</link>
+      <description>In a robot war, front-line commanders harness technology to game the battlefield and guide their soldiers. But sometimes the only action is a human one.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat</title>
+      <link>https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?mod=rss_worldnews</link>
+      <description>The commerce secretary is set to testify Thursday before Congress, where he will face questions about his agency’s handling of chip exports.</description>
+      <guid isPermaLink="true">https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?mod=rss_worldnews</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’</title>
+      <link>https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews</link>
+      <description>Ottawa’s spy chief said the country had disrupted “suspected lethal operations” linked to Iran’s intelligence agency.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews</guid>
+      <pubDate>Wed, 16 Dec 2026 21:57:00 +0000</pubDate>
+    </item>
     <item>
       <title>U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War</title>
       <link>https://www.wsj.com/world/russia/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews</link>
@@ -127,27 +148,6 @@
       <description>Bank of Canada Gov. Tiff Macklem said November’s consumer-price index report was a welcome development.</description>
       <guid isPermaLink="true">https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_worldnews</guid>
       <pubDate>Tue, 15 Dec 2026 22:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.</title>
-      <link>https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=rss_worldnews</link>
-      <description>The automaker believes subscriptions to its Full Self-Driving (Supervised) technology will be core to its business.</description>
-      <guid isPermaLink="true">https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=rss_worldnews</guid>
-      <pubDate>Tue, 15 Dec 2026 21:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment</title>
-      <link>https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833?mod=rss_worldnews</link>
-      <description>Vance, Rubio, Musk and Witkoff chatted amicably at a cocktail party with the Russian foreign minister, who has been shunned by European leaders.</description>
-      <guid isPermaLink="true">https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833?mod=rss_worldnews</guid>
-      <pubDate>Tue, 15 Dec 2026 18:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Five Takeaways From the First Day of the G-20 Summit</title>
-      <link>https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews</link>
-      <description>Hosting on home turf at one of his golf clubs in Florida, President Trump brought personal touches to the global forum.</description>
-      <guid isPermaLink="true">https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews</guid>
-      <pubDate>Tue, 15 Dec 2026 14:47:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

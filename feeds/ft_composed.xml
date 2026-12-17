@@ -8,7 +8,7 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:58:00 +0000</lastBuildDate>
     <item>
       <title>Altnet M&amp;A tests the UK’s willingness to move with the times</title>
       <link>https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1</link>
@@ -50,6 +50,13 @@
       <description>Funding Circle, for example, has nearly doubled in value this year</description>
       <guid isPermaLink="true">https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1</guid>
       <pubDate>Wed, 16 Dec 2026 05:00:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Europe’s luxury emporiums confront the end of China’s shopping spree</title>
+      <link>https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81?syn-25a6b1a6=1</link>
+      <description>A dramatic decline in Chinese big-spending visitors is forcing upmarket department stores to rethink their businesses</description>
+      <guid isPermaLink="true">https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81?syn-25a6b1a6=1</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:06 +0000</pubDate>
     </item>
     <item>
       <title>Bootleggers sell access to Anthropic’s Claude in China</title>
@@ -141,13 +148,6 @@
       <description>Russian president’s hardline comments condemned by European leaders</description>
       <guid isPermaLink="true">https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 15 Dec 2026 03:20:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>US stocks sink as ‘Santa rally’ fades</title>
-      <link>https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1</link>
-      <description>Wall Street reverses early gains at start of last full trading week of 2026</description>
-      <guid isPermaLink="true">https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1</guid>
-      <pubDate>Mon, 14 Dec 2026 21:26:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
