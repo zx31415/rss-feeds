@@ -8,18 +8,32 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:27:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:08:15 +0000</lastBuildDate>
+    <item>
+      <title>Lutnick blames Bessent and other Trump officials over Nvidia scandal</title>
+      <link>https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1</link>
+      <description>US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted</description>
+      <guid isPermaLink="true">https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:36 +0000</pubDate>
+    </item>
     <item>
       <title>Nasdaq soars as traders pivot back into AI stocks in late-year rally</title>
       <link>https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1</link>
       <description>Nvidia leads way higher after weeks of volatile trading on Wall Street</description>
       <guid isPermaLink="true">https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 15:51:34 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 20:23:54 +0000</pubDate>
     </item>
     <item>
-      <title>Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’</title>
+      <title>US passes bill to ban Chinese cars</title>
+      <link>https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1</link>
+      <description>Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers</description>
+      <guid isPermaLink="true">https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:34:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal</title>
       <link>https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1</link>
-      <description>Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies</description>
+      <description>Official testified before Congress over how sophisticated AI chips fell into the hands of Chinese companies</description>
       <guid isPermaLink="true">https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 13:42:07 +0000</pubDate>
     </item>
@@ -134,20 +148,6 @@
       <description>A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year</description>
       <guid isPermaLink="true">https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1</guid>
       <pubDate>Wed, 16 Dec 2026 04:21:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oracle to refund $13.3bn to customers after US tightens AI chip export rules</title>
-      <link>https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1</link>
-      <description>Group says ‘certain pre-payments’ will be returned following abandonment of deals</description>
-      <guid isPermaLink="true">https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1</guid>
-      <pubDate>Wed, 16 Dec 2026 01:34:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump-Xi bonhomie conceals deep US-China tensions</title>
-      <link>https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1</link>
-      <description>Historic four meetings in 12 months produce plenty of pomp but little substance</description>
-      <guid isPermaLink="true">https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 15 Dec 2026 23:49:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
