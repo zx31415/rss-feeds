@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:56:05 +0000</lastBuildDate>
+    <item>
+      <title>US tech stocks slip after one-day surge</title>
+      <link>https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1</link>
+      <description>Markets extend uncertain run as investors grapple with outlook for AI</description>
+      <guid isPermaLink="true">https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:31:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lenders’ festive truce spares Optimum a bankruptcy brawl</title>
+      <link>https://www.ft.com/content/8a9908c1-7df3-413e-9463-c0df8b47e284?syn-25a6b1a6=1</link>
+      <description>Collective action gives everyone some downside protection</description>
+      <guid isPermaLink="true">https://www.ft.com/content/8a9908c1-7df3-413e-9463-c0df8b47e284?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:20:02 +0000</pubDate>
+    </item>
     <item>
       <title>Andy Burnham joins the ‘shoot-for-the-stars’ club</title>
       <link>https://www.ft.com/content/6445b1d2-e407-4046-a041-971e9bfd5d6a?syn-25a6b1a6=1</link>
@@ -17,9 +31,9 @@
       <pubDate>Fri, 18 Dec 2026 05:00:31 +0000</pubDate>
     </item>
     <item>
-      <title>The unravelling of the international order</title>
+      <title>The fragmenting G2 world</title>
       <link>https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1</link>
-      <description>Global institutions are coming apart in the G2 age</description>
+      <description>Global institutions are coming apart in a world dominated by the US and China</description>
       <guid isPermaLink="true">https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1</guid>
       <pubDate>Fri, 18 Dec 2026 05:00:23 +0000</pubDate>
     </item>
@@ -134,20 +148,6 @@
       <description>Dutch payments platform benefits from giant rival Stripe’s plans to stay private</description>
       <guid isPermaLink="true">https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 05:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s plan to engineer nature</title>
-      <link>https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1</link>
-      <description>Researchers are finding hidden costs of Beijing’s project to plant billions of trees over the decades</description>
-      <guid isPermaLink="true">https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Altnet M&amp;A tests the UK’s willingness to move with the times</title>
-      <link>https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1</link>
-      <description>In trying to protect competition, CMA risks leaving the UK with a weaker broadband market and consumers worse off in the long run</description>
-      <guid isPermaLink="true">https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1</guid>
-      <pubDate>Wed, 16 Dec 2026 18:48:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
