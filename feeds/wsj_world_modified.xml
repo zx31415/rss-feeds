@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:25:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:02:58 +0000</lastBuildDate>
+    <item>
+      <title>A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran</title>
+      <link>https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=rss_worldnews</link>
+      <description>As winter descends, the aftereffects of an Israeli strike on a major gas field at the start of the war are kicking in.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=rss_worldnews</guid>
+      <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project</title>
       <link>https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>The trade deal, which still needs consent from the European Parliament, would lower or scrap tariffs for the vast majority of products shipped between the two regions.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews</guid>
       <pubDate>Wed, 16 Dec 2026 17:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The ‘French Milei’ Disrupting the Two-Horse Presidential Race</title>
-      <link>https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=rss_worldnews</link>
-      <description>Cannes Mayor David Lisnard is campaigning on deregulation, tax cuts and sharp reductions in public spending, drawing comparisons with Argentina’s president.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=rss_worldnews</guid>
-      <pubDate>Wed, 16 Dec 2026 17:06:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
