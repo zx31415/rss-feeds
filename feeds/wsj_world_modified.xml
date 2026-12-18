@@ -8,9 +8,16 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:53:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:25:18 +0000</lastBuildDate>
     <item>
-      <title>The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis</title>
+      <title>ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project</title>
+      <link>https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_worldnews</link>
+      <description>Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.</description>
+      <guid isPermaLink="true">https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_worldnews</guid>
+      <pubDate>Fri, 18 Dec 2026 00:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis</title>
       <link>https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews</link>
       <description>​Security Council’s 11 inconclusive votes on the next secretary-general could ​usher in a weak caretaker.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews</guid>
@@ -141,13 +148,6 @@
       <description>Cannes Mayor David Lisnard is campaigning on deregulation, tax cuts and sharp reductions in public spending, drawing comparisons with Argentina’s president.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=rss_worldnews</guid>
       <pubDate>Wed, 16 Dec 2026 17:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dangerous Gases Impede Scramble to Save Trapped Indian Miners</title>
-      <link>https://www.wsj.com/world/asia/dangerous-gases-impede-scramble-to-save-trapped-indian-miners-be4b01cb?mod=rss_worldnews</link>
-      <description>The death toll from an explosion that trapped dozens underground reached 18, as dangerous gases slowed rescue efforts.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/asia/dangerous-gases-impede-scramble-to-save-trapped-indian-miners-be4b01cb?mod=rss_worldnews</guid>
-      <pubDate>Wed, 16 Dec 2026 14:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
