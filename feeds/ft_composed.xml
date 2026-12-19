@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:29 +0000</lastBuildDate>
+    <item>
+      <title>Car finance fiasco gives banks an unwanted Christmas gift</title>
+      <link>https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1</link>
+      <description>The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution</description>
+      <guid isPermaLink="true">https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic analysts take many paths to non-enlightenment</title>
+      <link>https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1</link>
+      <description>The maker of the Claude chatbot’s value hangs on things no mortal can know</description>
+      <guid isPermaLink="true">https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:30 +0000</pubDate>
+    </item>
     <item>
       <title>Trump holds meeting with feuding cabinet members Lutnick and Bessent</title>
       <link>https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit</description>
       <guid isPermaLink="true">https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 10:04:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>The ghosts of corrections past</title>
-      <link>https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1</link>
-      <description>If things get worse for stocks, the Fed won’t be able to save us</description>
-      <guid isPermaLink="true">https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 05:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>BP just made itself a more attractive takeover target</title>
-      <link>https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1</link>
-      <description>It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders</description>
-      <guid isPermaLink="true">https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 05:00:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
