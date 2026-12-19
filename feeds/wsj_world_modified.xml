@@ -8,13 +8,20 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:49:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:44:55 +0000</lastBuildDate>
+    <item>
+      <title>Three People Rescued After U.S. Strike on Suspected Drug Boat</title>
+      <link>https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews</link>
+      <description>The survivors, who are being taken to Colombia, could offer rare firsthand accounts of Trump’s deadly boat strike campaign.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews</guid>
+      <pubDate>Sat, 19 Dec 2026 19:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine</title>
       <link>https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews</link>
       <description>A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 18:43:00 +0000</pubDate>
     </item>
     <item>
       <title>This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance</title>
@@ -141,13 +148,6 @@
       <description>The strategic value of the buffer zone, established after the Assad regime fell, is questioned even inside Israel after an errant artillery strike killed four United Nations peacekeepers.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews</guid>
       <pubDate>Thu, 17 Dec 2026 18:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords</title>
-      <link>https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews</link>
-      <description>The planned legislation would be one of the biggest shake-ups of British democracy in centuries.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews</guid>
-      <pubDate>Thu, 17 Dec 2026 18:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
