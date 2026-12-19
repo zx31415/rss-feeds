@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:49:55 +0000</lastBuildDate>
+    <item>
+      <title>China pulls first screenings of ‘Dune: Part Three’</title>
+      <link>https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1</link>
+      <description>Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes</description>
+      <guid isPermaLink="true">https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1</guid>
+      <pubDate>Sat, 19 Dec 2026 11:39:02 +0000</pubDate>
+    </item>
     <item>
       <title>Car finance fiasco gives banks an unwanted Christmas gift</title>
       <link>https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Beijing’s turn from capitalism to statism has not brought greater economic benefits to China’s citizens, says Yasheng Huang</description>
       <guid isPermaLink="true">https://www.ft.com/content/ee0138ed-5246-4cab-9e71-d727df3e227b?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 11:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>China signals extension of US trade war truce</title>
-      <link>https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1</link>
-      <description>Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit</description>
-      <guid isPermaLink="true">https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 10:04:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
