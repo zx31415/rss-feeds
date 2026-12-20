@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:56:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:15:18 +0000</lastBuildDate>
+    <item>
+      <title>China’s AI industry is in a dark mood</title>
+      <link>https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1</link>
+      <description>Setbacks severely dented the ability to keep pace with increasingly powerful American models</description>
+      <guid isPermaLink="true">https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 20 Dec 2026 18:00:01 +0000</pubDate>
+    </item>
     <item>
       <title>National Theatre should try on Wall Street’s methods as well as its money</title>
       <link>https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers</description>
       <guid isPermaLink="true">https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 16:34:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal</title>
-      <link>https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1</link>
-      <description>Official testified before Congress over how sophisticated AI chips fell into the hands of Chinese companies</description>
-      <guid isPermaLink="true">https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 13:42:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
