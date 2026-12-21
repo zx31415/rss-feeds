@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:56:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:30:40 +0000</lastBuildDate>
+    <item>
+      <title>US lawmakers vote for sweeping controls on AI chip exports to China</title>
+      <link>https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1</link>
+      <description>Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal</description>
+      <guid isPermaLink="true">https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 21 Dec 2026 22:02:24 +0000</pubDate>
+    </item>
     <item>
       <title>One-share-one-vote is a luxury EU airlines can’t easily afford</title>
       <link>https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill</description>
       <guid isPermaLink="true">https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1</guid>
       <pubDate>Thu, 17 Dec 2026 21:43:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nasdaq soars as traders pivot back into AI stocks in late-year rally</title>
-      <link>https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1</link>
-      <description>Nvidia leads way higher after weeks of volatile trading on Wall Street</description>
-      <guid isPermaLink="true">https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 21:13:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
