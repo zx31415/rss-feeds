@@ -8,13 +8,27 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:11:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:53:20 +0000</lastBuildDate>
     <item>
       <title>Chip stocks fall on US export curbs</title>
       <link>https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1</link>
       <description>Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing</description>
       <guid isPermaLink="true">https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 18:25:03 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 22:22:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds</title>
+      <link>https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1</link>
+      <description>Also in today’s newsletter: Hong Kong’s Jimmy Lai hospitalised and chip stocks fall on US export curbs</description>
+      <guid isPermaLink="true">https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:37:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hong Kong’s Jimmy Lai hospitalised</title>
+      <link>https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1</link>
+      <description>Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence</description>
+      <guid isPermaLink="true">https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 22 Dec 2026 20:27:21 +0000</pubDate>
     </item>
     <item>
       <title>Shareholders have a chance to prevent the next Nvidia-style scandal</title>
@@ -134,20 +148,6 @@
       <description>The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution</description>
       <guid isPermaLink="true">https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1</guid>
       <pubDate>Sat, 19 Dec 2026 05:00:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic analysts take many paths to non-enlightenment</title>
-      <link>https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1</link>
-      <description>The maker of the Claude chatbot’s value hangs on things no mortal can know</description>
-      <guid isPermaLink="true">https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1</guid>
-      <pubDate>Sat, 19 Dec 2026 05:00:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump holds meeting with feuding cabinet members Lutnick and Bessent</title>
-      <link>https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1</link>
-      <description>Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal</description>
-      <guid isPermaLink="true">https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1</guid>
-      <pubDate>Fri, 18 Dec 2026 23:46:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
