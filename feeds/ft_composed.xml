@@ -8,13 +8,27 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:30:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:36:27 +0000</lastBuildDate>
     <item>
       <title>US lawmakers vote for sweeping controls on AI chip exports to China</title>
       <link>https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1</link>
       <description>Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal</description>
       <guid isPermaLink="true">https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1</guid>
-      <pubDate>Mon, 21 Dec 2026 22:02:24 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 00:55:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your doomscrolling is Big Tech’s profit-maxing secret weapon</title>
+      <link>https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?syn-25a6b1a6=1</link>
+      <description>Europe's objections to TikTok’s ‘infinite scroll’ take aim at a powerful means of keeping users of social media engaged</description>
+      <guid isPermaLink="true">https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>China is strengthening the plumbing for global use of the renminbi</title>
+      <link>https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d</link>
+      <description>London is playing a key role in the development of offshore hubs for the currency</description>
+      <guid isPermaLink="true">https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:02 +0000</pubDate>
     </item>
     <item>
       <title>One-share-one-vote is a luxury EU airlines can’t easily afford</title>
@@ -134,20 +148,6 @@
       <description>Fully automated underground wastewater plant highlights the country’s advances in water technology</description>
       <guid isPermaLink="true">https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471?syn-25a6b1a6=1</guid>
       <pubDate>Fri, 18 Dec 2026 05:00:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chinese IPO applications plummet 94% in second half</title>
-      <link>https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1</link>
-      <description>Only 15 listing bids accepted for review as regulators seek to limit offerings to support markets</description>
-      <guid isPermaLink="true">https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1</guid>
-      <pubDate>Fri, 18 Dec 2026 04:02:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>FirstFT: Nasdaq soars as AI optimism returns</title>
-      <link>https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1</link>
-      <description>Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill</description>
-      <guid isPermaLink="true">https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1</guid>
-      <pubDate>Thu, 17 Dec 2026 21:43:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
