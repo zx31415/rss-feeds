@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:53:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:22:22 +0000</lastBuildDate>
+    <item>
+      <title>The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks</title>
+      <link>https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7?mod=rss_worldnews</link>
+      <description>Vessels languish for years, costing the U.S. and other governments billions of dollars even as they try to build new subs.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7?mod=rss_worldnews</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 +0000</pubDate>
+    </item>
     <item>
       <title>Allies and Rivals Unite Against U.S. Chip Crackdown</title>
       <link>https://www.wsj.com/politics/policy/allies-and-rivals-unite-against-u-s-chip-crackdown-28b6a83c?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Nvidia will need a sign-off from the European Commission to close the transaction, the EU’s executive arm said Monday.</description>
       <guid isPermaLink="true">https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_worldnews</guid>
       <pubDate>Mon, 21 Dec 2026 13:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Dune’ Crosses a ‘Political Red Line’ in China With Nod to Dalai Lama</title>
-      <link>https://www.wsj.com/world/china/dune-crosses-a-political-red-line-in-china-with-nod-to-dalai-lama-b20ce419?mod=rss_worldnews</link>
-      <description>The Chinese premiere was canceled after the film’s costume designer said the Tibetan spiritual leader inspired one of Timothée Chalamet’s outfits.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/china/dune-crosses-a-political-red-line-in-china-with-nod-to-dalai-lama-b20ce419?mod=rss_worldnews</guid>
-      <pubDate>Mon, 21 Dec 2026 09:57:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
