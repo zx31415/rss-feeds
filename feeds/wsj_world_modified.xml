@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:35:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:45:50 +0000</lastBuildDate>
+    <item>
+      <title>U.S. Extends Trade Truce With China to July</title>
+      <link>https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews</link>
+      <description>The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews</guid>
+      <pubDate>Wed, 23 Dec 2026 23:23:00 +0000</pubDate>
+    </item>
     <item>
       <title>SpaceX Acknowledges Throttling Ukraine Drone Forces</title>
       <link>https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>China’s military finds ways around U.S. chip bans as Trump and Xi confront fraying ties and broken trade promises.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews</guid>
       <pubDate>Tue, 22 Dec 2026 11:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.K. Government Cut Borrowing in November</title>
-      <link>https://www.wsj.com/world/uk/u-k-government-cut-borrowing-in-november-b974437c?mod=rss_worldnews</link>
-      <description>The U.K. government borrowed less in November than a year earlier, keeping it on track to reduce its budget deficit for a second straight year.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/uk/u-k-government-cut-borrowing-in-november-b974437c?mod=rss_worldnews</guid>
-      <pubDate>Tue, 22 Dec 2026 09:07:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

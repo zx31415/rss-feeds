@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:35:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:45:50 +0000</lastBuildDate>
+    <item>
+      <title>US and China agree 6-month extension to trade truce</title>
+      <link>https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1</link>
+      <description>Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July</description>
+      <guid isPermaLink="true">https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1</guid>
+      <pubDate>Wed, 23 Dec 2026 23:07:50 +0000</pubDate>
+    </item>
     <item>
       <title>The art of being the right kind of horrible boss</title>
       <link>https://www.ft.com/content/bd5849a1-5339-449a-9f50-1ee3e31c20b0?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Force, not argument, counts in today’s opaque G2 world</description>
       <guid isPermaLink="true">https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1</guid>
       <pubDate>Mon, 21 Dec 2026 05:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s AI industry is in a dark mood</title>
-      <link>https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1</link>
-      <description>Setbacks severely dented the ability to keep pace with increasingly powerful American models</description>
-      <guid isPermaLink="true">https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1</guid>
-      <pubDate>Sun, 20 Dec 2026 18:00:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
