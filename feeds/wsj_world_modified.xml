@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:22:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:59 +0000</lastBuildDate>
+    <item>
+      <title>Europe Races to Guard Its Energy Grid From Attack</title>
+      <link>https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews</link>
+      <description>After Russia’s strikes on Ukraine, NATO and the EU are aiming to ensure cyberattacks or sabotage don’t cripple the bloc’s militaries or economy.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews</guid>
+      <pubDate>Thu, 24 Dec 2026 16:50:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ukraine, Russia Begin Fragile Christmas Truce</title>
       <link>https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Exports powered growth in 2026, but property-market woes and an investment crunch dragged on the economy.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews</guid>
       <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>In Ukraine’s Far West Lies an Island of Normalcy—as Far From Russia as Possible</title>
-      <link>https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a?mod=rss_worldnews</link>
-      <description>Thousands are moving to the city of Uzhhorod for relief from Russian airstrikes and power outages.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a?mod=rss_worldnews</guid>
-      <pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
