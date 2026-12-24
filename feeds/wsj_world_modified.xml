@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:45:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:21:47 +0000</lastBuildDate>
+    <item>
+      <title>Iraq Feels the Squeeze as American Pressure on Iran Builds</title>
+      <link>https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews</link>
+      <description>Iranian attacks on ships at anchor and U.S. pressure on Tehran are posing a challenge for Iraqi leaders as they try to disarm militias at home.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>U.S. Extends Trade Truce With China to July</title>
       <link>https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Here’s what you need to know about the Export Controls Modernization Act of 2026.</description>
       <guid isPermaLink="true">https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews</guid>
       <pubDate>Tue, 22 Dec 2026 13:24:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>You Asked About Xi Jinping’s China. Here Are Some Answers.</title>
-      <link>https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews</link>
-      <description>China’s military finds ways around U.S. chip bans as Trump and Xi confront fraying ties and broken trade promises.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews</guid>
-      <pubDate>Tue, 22 Dec 2026 11:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
