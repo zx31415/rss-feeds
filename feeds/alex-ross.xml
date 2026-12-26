@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 13 Nov 2026 00:33:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:51:15 +0000</lastBuildDate>
+    <item>
+      <title>The Transcendent Hotness of Montgomery Clift</title>
+      <link>https://www.newyorker.com/culture/the-weekend-essay/the-transcendent-hotness-of-montgomery-clift</link>
+      <description>Why gay men of a certain age have never fallen out of love with the tragically short-lived Monty, one of Hollywood’s greatest actors.</description>
+      <guid isPermaLink="true">https://www.newyorker.com/culture/the-weekend-essay/the-transcendent-hotness-of-montgomery-clift</guid>
+      <pubDate>Sat, 26 Dec 2026 22:51:14 +0000</pubDate>
+    </item>
     <item>
       <title>What Is It About Rock Music and Fascism?</title>
       <link>https://www.newyorker.com/books/under-review/what-is-it-about-rock-music-and-fascism</link>
@@ -71,13 +78,6 @@
       <description>A Washington, D.C., native says goodbye to the arts complex before Trump’s wrecking crew goes to work on it.</description>
       <guid isPermaLink="true">https://www.newyorker.com/culture/the-lede/an-elegy-for-the-kennedy-center</guid>
       <pubDate>Sun, 06 Sep 2026 08:53:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Went Wrong When Susan Sontag Met Thomas Mann?</title>
-      <link>https://www.newyorker.com/culture/the-weekend-essay/what-went-wrong-when-susan-sontag-met-thomas-mann</link>
-      <description>An eyewitness recalls the fraught encounter between a precocious American college student and a titan of German literature.</description>
-      <guid isPermaLink="true">https://www.newyorker.com/culture/the-weekend-essay/what-went-wrong-when-susan-sontag-met-thomas-mann</guid>
-      <pubDate>Sun, 06 Sep 2026 08:53:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
