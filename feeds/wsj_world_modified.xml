@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:28:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:44:35 +0000</lastBuildDate>
+    <item>
+      <title>Who Is Actually Running Cuba? These Are the Key Figures to Know</title>
+      <link>https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</link>
+      <description>Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Migrant Family Returned to Trump’s New Venezuela—and Soon Left</title>
+      <link>https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews</link>
+      <description>“I’m starting to remember all the reasons I left.” Despite U.S. talk of a transformed nation, the couple encountered many of the same hardships that drove millions to flee.</description>
+      <guid isPermaLink="true">https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Finland Says Russia Has Violated Its Airspace a Second Time This Week</title>
       <link>https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews</link>
@@ -134,20 +148,6 @@
       <description>A rural exodus, falling birthrates and tougher labor rules are squeezing growers in the world’s largest net food exporter, driving up supermarket prices.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade?mod=rss_worldnews</guid>
       <pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iraq Feels the Squeeze as American Pressure on Iran Builds</title>
-      <link>https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews</link>
-      <description>U.S. pressure on Tehran and Iranian attacks on ships at anchor are posing a challenge for Baghdad’s leaders as they try to disarm militias at home.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews</guid>
-      <pubDate>Thu, 24 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpaceX Acknowledges Throttling Ukraine Drone Forces</title>
-      <link>https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews</link>
-      <description>Elon Musk’s company says its Pentagon-contracted service for Ukrainian forces was never intended to cover drones.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews</guid>
-      <pubDate>Wed, 23 Dec 2026 20:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
