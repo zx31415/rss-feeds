@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:38:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:57:44 +0000</lastBuildDate>
+    <item>
+      <title>Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill</title>
+      <link>https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews</link>
+      <description>Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews</guid>
+      <pubDate>Sun, 27 Dec 2026 22:25:00 +0000</pubDate>
+    </item>
     <item>
       <title>Israel Kills Top Hezbollah Military Commander in Lebanon</title>
       <link>https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews</link>
@@ -40,6 +47,7 @@
     <item>
       <title>China Industrial Profit Growth Slows in November</title>
       <link>https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews</link>
+      <description>China’s industrial profit growth slowed in November, official data showed Sunday, despite a global artificial-intelligence boom continuing to bolster earnings in the electronics industry.</description>
       <guid isPermaLink="true">https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews</guid>
       <pubDate>Sun, 27 Dec 2026 01:53:00 +0000</pubDate>
     </item>
@@ -58,17 +66,17 @@
       <pubDate>Sat, 26 Dec 2026 16:49:00 +0000</pubDate>
     </item>
     <item>
-      <title>Who Is Actually Running Cuba? These Are the Key Figures to Know</title>
-      <link>https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</link>
-      <description>Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</guid>
-      <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>A Migrant Family Returned to Trump’s New Venezuela—and Soon Left</title>
       <link>https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews</link>
       <description>“I’m starting to remember all the reasons I left.” Despite U.S. talk of a transformed nation, the couple encountered many of the same hardships that drove millions to flee.</description>
       <guid isPermaLink="true">https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Who Is Actually Running Cuba? These Are the Key Figures to Know</title>
+      <link>https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</link>
+      <description>Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews</guid>
       <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -140,13 +148,6 @@
       <description>Plus, smartphone thefts are sending companies hunting for a cause, and the Fed’s preferred inflation measure hit a three-year high.</description>
       <guid isPermaLink="true">https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews</guid>
       <pubDate>Thu, 24 Dec 2026 11:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore</title>
-      <link>https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews</link>
-      <description>The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews</guid>
-      <pubDate>Thu, 24 Dec 2026 11:19:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

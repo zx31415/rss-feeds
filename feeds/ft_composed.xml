@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:57:44 +0000</lastBuildDate>
+    <item>
+      <title>Trump says China export controls bill will become law without his signature</title>
+      <link>https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1</link>
+      <description>President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US</description>
+      <guid isPermaLink="true">https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 27 Dec 2026 22:18:51 +0000</pubDate>
+    </item>
     <item>
       <title>As Trump’s watchdogs step back, ambitious AGs step up</title>
       <link>https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs</description>
       <guid isPermaLink="true">https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 22 Dec 2026 13:18:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reckitt shares slide on China social media advertising warning</title>
-      <link>https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1</link>
-      <description>London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country</description>
-      <guid isPermaLink="true">https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 10:05:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
