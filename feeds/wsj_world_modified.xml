@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:38:02 +0000</lastBuildDate>
+    <item>
+      <title>Israel Kills Top Hezbollah Military Commander in Lebanon</title>
+      <link>https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews</link>
+      <description>The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews</guid>
+      <pubDate>Sun, 27 Dec 2026 14:37:00 +0000</pubDate>
+    </item>
     <item>
       <title>See How China’s Navy Is Advancing in the Pacific</title>
       <link>https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews</link>
@@ -140,13 +147,6 @@
       <description>The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews</guid>
       <pubDate>Thu, 24 Dec 2026 11:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks</title>
-      <link>https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_worldnews</link>
-      <description>Plus, the WSJ Sports staff shares the moments that defined the year, and our columnist hits the town for a night out with Gen Z.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_worldnews</guid>
-      <pubDate>Thu, 24 Dec 2026 11:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
