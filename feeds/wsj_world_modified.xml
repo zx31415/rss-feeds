@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:43:19 +0000</lastBuildDate>
+    <item>
+      <title>How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’</title>
+      <link>https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews</link>
+      <description>Ukraine’s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews</guid>
+      <pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill</title>
       <link>https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Plus: Bodyguard sues American Express CEO, claims he made racist remarks, and China chip body urges ‘forceful’ response to U.S. bill.</description>
       <guid isPermaLink="true">https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews</guid>
       <pubDate>Thu, 24 Dec 2026 12:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.S., China Extend Trade Truce to July</title>
-      <link>https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews</link>
-      <description>Plus, smartphone thefts are sending companies hunting for a cause, and the Fed’s preferred inflation measure hit a three-year high.</description>
-      <guid isPermaLink="true">https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews</guid>
-      <pubDate>Thu, 24 Dec 2026 11:56:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
