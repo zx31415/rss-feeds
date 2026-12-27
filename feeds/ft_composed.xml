@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:44:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:03:00 +0000</lastBuildDate>
+    <item>
+      <title>As Trump’s watchdogs step back, ambitious AGs step up</title>
+      <link>https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1</link>
+      <description>The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”</description>
+      <guid isPermaLink="true">https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wall Street’s value stocks beat growth by widest margin in decades</title>
+      <link>https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1</link>
+      <description>Stocks seen as protection against downturns have soared as AI rally has unwound</description>
+      <guid isPermaLink="true">https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:20 +0000</pubDate>
+    </item>
     <item>
       <title>China on course for $300bn tax record after crackdown on wealthy</title>
       <link>https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>London-listed maker of Durex and Strepsils says tighter restrictions dented revenues in the country</description>
       <guid isPermaLink="true">https://www.ft.com/content/ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 22 Dec 2026 10:05:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>China summons its chipmakers over threat from new US controls</title>
-      <link>https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1</link>
-      <description>CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation</description>
-      <guid isPermaLink="true">https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 08:56:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>What US chip export controls will mean for Nvidia and the world</title>
-      <link>https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1</link>
-      <description>Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea</description>
-      <guid isPermaLink="true">https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 08:14:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
