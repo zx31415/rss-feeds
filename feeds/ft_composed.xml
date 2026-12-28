@@ -8,18 +8,39 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:02:55 +0000</lastBuildDate>
+    <item>
+      <title>Rising Chinese import prices threaten Europe’s cheap goods dividend</title>
+      <link>https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1</link>
+      <description>Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months</description>
+      <guid isPermaLink="true">https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>China puts brakes on infrastructure spending splurge</title>
+      <link>https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1</link>
+      <description>Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth</description>
+      <guid isPermaLink="true">https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>HSBC cracks down on property loans in Hong Kong</title>
+      <link>https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1</link>
+      <description>Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals</description>
+      <guid isPermaLink="true">https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1</guid>
+      <pubDate>Mon, 28 Dec 2026 01:31:51 +0000</pubDate>
+    </item>
     <item>
       <title>Trump says China export controls bill will become law without his signature</title>
       <link>https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1</link>
       <description>President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US</description>
       <guid isPermaLink="true">https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1</guid>
-      <pubDate>Sun, 27 Dec 2026 22:18:51 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 23:35:47 +0000</pubDate>
     </item>
     <item>
       <title>As Trump’s watchdogs step back, ambitious AGs step up</title>
       <link>https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1</link>
-      <description>The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”</description>
+      <description>The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’</description>
       <guid isPermaLink="true">https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1</guid>
       <pubDate>Sun, 27 Dec 2026 05:00:21 +0000</pubDate>
     </item>
@@ -127,27 +148,6 @@
       <description>Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing</description>
       <guid isPermaLink="true">https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 22 Dec 2026 22:22:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds</title>
-      <link>https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1</link>
-      <description>Also in today’s newsletter: Hong Kong’s Jimmy Lai hospitalised and chip stocks fall on US export curbs</description>
-      <guid isPermaLink="true">https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 21:37:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hong Kong’s Jimmy Lai hospitalised</title>
-      <link>https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1</link>
-      <description>Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence</description>
-      <guid isPermaLink="true">https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 20:27:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shareholders have a chance to prevent the next Nvidia-style scandal</title>
-      <link>https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1</link>
-      <description>Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs</description>
-      <guid isPermaLink="true">https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 22 Dec 2026 13:18:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
