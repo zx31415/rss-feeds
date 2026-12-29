@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:31:18 +0000</lastBuildDate>
+    <item>
+      <title>The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba</title>
+      <link>https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews</link>
+      <description>Video, photos, flight-tracking data and satellite imagery show how the overnight attack on a Havana shipyard unfolded.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews</guid>
+      <pubDate>Tue, 29 Dec 2026 02:19:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Online Gig Economy Is Supercharging Organized Crime</title>
       <link>https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews</guid>
       <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China Industrial Profit Growth Slows in November</title>
-      <link>https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews</link>
-      <description>China’s industrial profit growth slowed in November, official data showed Sunday, despite a global artificial-intelligence boom continuing to bolster earnings in the electronics industry.</description>
-      <guid isPermaLink="true">https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews</guid>
-      <pubDate>Sun, 27 Dec 2026 01:53:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

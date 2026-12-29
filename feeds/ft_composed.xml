@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:59:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:31:18 +0000</lastBuildDate>
+    <item>
+      <title>Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026</title>
+      <link>https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1</link>
+      <description>CSI 300 index on track for its biggest annual slide since the pandemic</description>
+      <guid isPermaLink="true">https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1</guid>
+      <pubDate>Tue, 29 Dec 2026 01:00:01 +0000</pubDate>
+    </item>
     <item>
       <title>US college athletes get a lesson in unequal economics</title>
       <link>https://www.ft.com/content/2f9cd935-d954-4388-a47b-aebe8bca650d?syn-25a6b1a6=1</link>
@@ -141,13 +148,6 @@
       <description>Bluntness can be a virtue, but only when delivered with civility</description>
       <guid isPermaLink="true">https://www.ft.com/content/bd5849a1-5339-449a-9f50-1ee3e31c20b0?syn-25a6b1a6=1</guid>
       <pubDate>Wed, 23 Dec 2026 13:19:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Imperial Brands is right to mount a spirited defence</title>
-      <link>https://www.ft.com/content/70c1f229-28e0-415c-964c-b3aa3f3a0acd?syn-25a6b1a6=1</link>
-      <description>Altria and Japan Tobacco’s offer is still on the low side</description>
-      <guid isPermaLink="true">https://www.ft.com/content/70c1f229-28e0-415c-964c-b3aa3f3a0acd?syn-25a6b1a6=1</guid>
-      <pubDate>Wed, 23 Dec 2026 05:00:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
