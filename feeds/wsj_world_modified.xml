@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:31:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:10:15 +0000</lastBuildDate>
+    <item>
+      <title>U.S. Removes CXMT From Pentagon’s List of Chinese Military Companies</title>
+      <link>https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc?mod=rss_worldnews</link>
+      <description>The move is a legal win for the Chinese memory maker even as the U.S. tightens restrictions on exports of advanced chips.</description>
+      <guid isPermaLink="true">https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc?mod=rss_worldnews</guid>
+      <pubDate>Tue, 29 Dec 2026 04:18:00 +0000</pubDate>
+    </item>
     <item>
       <title>The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba</title>
       <link>https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews</link>
@@ -24,7 +31,7 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Live Q&amp;A: Ask Us Your Biggest Questions About U.S. Strikes on Cuba</title>
+      <title>Submit Your Questions About the Strike</title>
       <link>https://www.wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews</link>
       <description>Join our reporters for a real-time written Q&amp;A on Tuesday, Dec. 29 from 2:30 to 3:30 p.m. ET. WSJ subscribers can submit their questions below beforehand.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews</guid>
@@ -50,6 +57,13 @@
       <description>Oil prices settled lower Monday, giving up early gains that followed news of a U.S. strike on a Cuban military facility that the Trump administration said was aimed at neutralizing the island nation’s drone program.</description>
       <guid isPermaLink="true">https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews</guid>
       <pubDate>Mon, 28 Dec 2026 20:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny</title>
+      <link>https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_worldnews</link>
+      <description>There was no clear intelligence that Havana planned an attack or could carry one out, current and former officials say.</description>
+      <guid isPermaLink="true">https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_worldnews</guid>
+      <pubDate>Mon, 28 Dec 2026 19:49:00 +0000</pubDate>
     </item>
     <item>
       <title>Iran Rejects U.S. Move for Direct Negotiations Over War</title>
@@ -133,20 +147,6 @@
       <link>https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews</link>
       <description>An analysis of more than a decade of ship movements shows how Chinese ships are extending their reach.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews</guid>
-      <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump’s Right-Wing Allies in South America Hit a Wall of Discontent</title>
-      <link>https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews</link>
-      <description>Plunging polls, protests and election setbacks threaten to erode a coalition Washington relies on for trade, migration and countering China.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4?mod=rss_worldnews</guid>
-      <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Clue Linking a Chain of European Disasters to Sabotage</title>
-      <link>https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews</link>
-      <description>Many explosions and fires that officials link to Russia happened predawn, an unusual time for industrial accidents.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews</guid>
       <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
