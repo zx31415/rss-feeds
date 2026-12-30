@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:05:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:43:47 +0000</lastBuildDate>
+    <item>
+      <title>High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods</title>
+      <link>https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews</link>
+      <description>After a deluge that killed thousands, Nepal has embarked on a risky project to lower four glacial lakes.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews</guid>
+      <pubDate>Wed, 30 Dec 2026 18:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay</title>
+      <link>https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews</link>
+      <description>“Mayberry with palm trees” has a bowling alley, suburban-style homes and high school alums shaped by a nuclear standoff.</description>
+      <guid isPermaLink="true">https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews</guid>
+      <pubDate>Wed, 30 Dec 2026 18:14:00 +0000</pubDate>
+    </item>
     <item>
       <title>U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda</title>
       <link>https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews</link>
@@ -45,17 +59,17 @@
       <pubDate>Wed, 30 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How Elon Musk Became a One-Man Superpower in the Ukraine War</title>
-      <link>https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews</link>
-      <description>The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants</title>
       <link>https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews</link>
       <description>The U.S. attack is the latest and most significant challenge to unlocking a deal with the island’s communist leadership.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Elon Musk Became a One-Man Superpower in the Ukraine War</title>
+      <link>https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews</link>
+      <description>The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews</guid>
       <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -134,20 +148,6 @@
       <description>Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?mod=rss_worldnews</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Live Q&amp;A: Ask Us Your Biggest Questions About U.S. Strike on Cuba</title>
-      <link>https://www.wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews</link>
-      <description>Join our reporters for a real-time written Q&amp;A on Tuesday, Dec. 29 from 2:30 to 3:30 p.m. ET. WSJ subscribers can submit their questions below beforehand.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews</guid>
-      <pubDate>Mon, 28 Dec 2026 23:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cuba Targets Dissent With Arrests, Surveillance and Snitching</title>
-      <link>https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a?mod=rss_worldnews</link>
-      <description>Activists said an expected wave of repression had already begun just hours after the U.S. attacked the country.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a?mod=rss_worldnews</guid>
-      <pubDate>Mon, 28 Dec 2026 21:11:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
