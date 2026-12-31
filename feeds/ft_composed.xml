@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:50:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:27:00 +0000</lastBuildDate>
+    <item>
+      <title>US stocks post slim gains in worst year since 2022</title>
+      <link>https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1</link>
+      <description>Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt</description>
+      <guid isPermaLink="true">https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 31 Dec 2026 21:03:17 +0000</pubDate>
+    </item>
     <item>
       <title>What horses, rubber and engineers taught China about supply chains</title>
       <link>https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1</link>
@@ -140,13 +147,6 @@
       <link>https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1</link>
       <description>Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business</description>
       <guid isPermaLink="true">https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>China has a trade advantage — but not because of subsidies</title>
-      <link>https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1</link>
-      <description>A system devoted to providing cheap labour, land and capital does not need preferential loans</description>
-      <guid isPermaLink="true">https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 29 Dec 2026 05:00:12 +0000</pubDate>
     </item>
   </channel>
