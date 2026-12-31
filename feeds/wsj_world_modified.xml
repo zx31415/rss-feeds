@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:38:54 +0000</lastBuildDate>
+    <item>
+      <title>How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre</title>
+      <link>https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?mod=rss_worldnews</link>
+      <description>Kyiv’s soldiers took part in the siege of El Fasher. The aftermath left thousands dead.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?mod=rss_worldnews</guid>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>America’s Fight With Canada Has a Surprise Winner: China</title>
       <link>https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews</guid>
       <pubDate>Tue, 29 Dec 2026 11:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba</title>
-      <link>https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews</link>
-      <description>Video, photos, flight-tracking data and satellite imagery show how the overnight attack on a Havana shipyard unfolded.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews</guid>
-      <pubDate>Tue, 29 Dec 2026 02:19:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
