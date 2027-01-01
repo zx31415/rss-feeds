@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:48:21 +0000</lastBuildDate>
+    <item>
+      <title>Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall</title>
+      <link>https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews</link>
+      <description>A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Trump Raises Tariffs on Canadian Autos to 35%</title>
       <link>https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews</link>
@@ -141,13 +148,6 @@
       <description>Lending jumped in November despite rising borrowing costs as the European Central Bank has lifted its key interest rate to contain a pickup in inflation.</description>
       <guid isPermaLink="true">https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews</guid>
       <pubDate>Wed, 30 Dec 2026 10:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kim Rebukes U.S. for Strike on Cuba but Praises Trump</title>
-      <link>https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews</link>
-      <description>The North Korean leader left the door open to a meeting with President Trump but set the bar high.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews</guid>
-      <pubDate>Wed, 30 Dec 2026 08:46:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
