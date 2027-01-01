@@ -8,7 +8,28 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:48:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:36:20 +0000</lastBuildDate>
+    <item>
+      <title>Gucci puts a posh spin on the ‘prawn sandwich’ crisis</title>
+      <link>https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1</link>
+      <description>Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers</description>
+      <guid isPermaLink="true">https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can AI defence hotshot Helsing keep up its impressive altitude?</title>
+      <link>https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1</link>
+      <description>The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware</description>
+      <guid isPermaLink="true">https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why China is worried about AI’s encryption threat</title>
+      <link>https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1</link>
+      <description>Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model</description>
+      <guid isPermaLink="true">https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:17 +0000</pubDate>
+    </item>
     <item>
       <title>Law firm fired lawyer accused of targeting US diplomats for China</title>
       <link>https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1</link>
@@ -127,27 +148,6 @@
       <description>Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers</description>
       <guid isPermaLink="true">https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1</guid>
       <pubDate>Tue, 29 Dec 2026 14:14:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wall Street banks shrug off IPO trading weakness with fee bonanza</title>
-      <link>https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1</link>
-      <description>Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn</description>
-      <guid isPermaLink="true">https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 14:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>UK parliament to snub Chinese premier during visit</title>
-      <link>https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1</link>
-      <description>Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators</description>
-      <guid isPermaLink="true">https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 12:07:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>UK banks fight their version of the £100k tax trap</title>
-      <link>https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1</link>
-      <description>Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business</description>
-      <guid isPermaLink="true">https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
