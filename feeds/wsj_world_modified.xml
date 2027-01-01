@@ -8,7 +8,7 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:36:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:09:55 +0000</lastBuildDate>
     <item>
       <title>The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground</title>
       <link>https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews</link>
@@ -42,13 +42,6 @@
       <description>A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump Raises Tariffs on Canadian Autos to 35%</title>
-      <link>https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews</link>
-      <description>The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.</description>
-      <guid isPermaLink="true">https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews</guid>
-      <pubDate>Thu, 31 Dec 2026 23:16:00 +0000</pubDate>
     </item>
     <item>
       <title>This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ</title>
@@ -147,6 +140,13 @@
       <description>As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews</guid>
       <pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s</title>
+      <link>https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews</link>
+      <description>The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews</guid>
+      <pubDate>Wed, 30 Dec 2026 21:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
