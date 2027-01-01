@@ -8,7 +8,21 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:36:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:44:48 +0000</lastBuildDate>
+    <item>
+      <title>China calls on AI developers to ‘control extreme risks’</title>
+      <link>https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1</link>
+      <description>Beijing publishes draft of its first comprehensive law governing the technology</description>
+      <guid isPermaLink="true">https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 01 Jan 2027 09:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chinese court declares Evergrande onshore unit bankrupt</title>
+      <link>https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1</link>
+      <description>Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy</description>
+      <guid isPermaLink="true">https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1</guid>
+      <pubDate>Fri, 01 Jan 2027 08:16:17 +0000</pubDate>
+    </item>
     <item>
       <title>Gucci puts a posh spin on the ‘prawn sandwich’ crisis</title>
       <link>https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1</link>
@@ -134,20 +148,6 @@
       <description>Cleantech groups double down on research spending despite government campaign against overcapacity</description>
       <guid isPermaLink="true">https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1</guid>
       <pubDate>Wed, 30 Dec 2026 00:26:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Doomspending’ gives the US economy a bittersweet boost</title>
-      <link>https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1</link>
-      <description>Lower-income households now lead total credit and debit card spending growth despite consumer pessimism</description>
-      <guid isPermaLink="true">https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 17:28:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>What airlines can do to fix the sputtering engine market</title>
-      <link>https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1</link>
-      <description>Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers</description>
-      <guid isPermaLink="true">https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1</guid>
-      <pubDate>Tue, 29 Dec 2026 14:14:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
