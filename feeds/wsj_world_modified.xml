@@ -8,7 +8,14 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>gh-rss-builder</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:09:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:48:39 +0000</lastBuildDate>
+    <item>
+      <title>U.S. and Israel Launch Airstrikes Against Iran</title>
+      <link>https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews</link>
+      <description>Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.</description>
+      <guid isPermaLink="true">https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews</guid>
+      <pubDate>Fri, 01 Jan 2027 23:17:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground</title>
       <link>https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews</link>
@@ -140,13 +147,6 @@
       <description>As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.</description>
       <guid isPermaLink="true">https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews</guid>
       <pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s</title>
-      <link>https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews</link>
-      <description>The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.</description>
-      <guid isPermaLink="true">https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews</guid>
-      <pubDate>Wed, 30 Dec 2026 21:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
